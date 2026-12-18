@@ -9,7 +9,7 @@ from .db import connection
 from .schemas import EventIn, AnswerIn
 
 app = FastAPI(title="Synq AI Procurement Evidence API", version="1.1.0")
-PAYMENT_RE = re.compile(r"^Payment terms: net ([1-9][0-9]*) days\\.$", re.IGNORECASE)
+PAYMENT_RE = re.compile(r"^Payment terms: net ([1-9][0-9]*) days\.$", re.IGNORECASE)
 
 def canonical(obj):
     return json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
